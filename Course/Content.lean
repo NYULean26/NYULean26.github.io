@@ -317,8 +317,14 @@ def schedule : Array Meeting := #[
   {
     date := date "2026-12-02" "Dec 2"
     kind := .lecture 13
-    title := "Agentic Lean proof generation I"
-    application := some "Explore a generate–check–retry proof agent."
+    title := "Operational semantics"
+    detail := some "Define big-step and small-step semantics for WHILE in Lean. Trace an execution, prove determinism, and relate terminating runs in the two semantics."
+    sourceMaterial := #[
+      ⟨"Brown CS1715: LoVe chapter 9", "https://browncs1715.github.io/lectures/LoVe09_OperationalSemantics_Demo.html"⟩
+    ]
+    materials := #[
+      .link ⟨"Week 13 worksheets and slides", "https://github.com/NYULean26/Lectures/tree/main/Week%2013"⟩
+    ]
     work := #[work "Project work"]
   },
   {
