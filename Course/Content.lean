@@ -318,7 +318,7 @@ def schedule : Array Meeting := #[
     date := date "2026-12-02" "Dec 2"
     kind := .lecture 13
     title := "Operational semantics"
-    detail := some "Define big-step and small-step semantics for WHILE in Lean. Trace an execution, prove determinism, and relate terminating runs in the two semantics."
+    detail := some "Define big-step and small-step semantics for WHILE in Lean. Trace an execution, prove determinism, and relate terminating runs in the two semantics. Second half - guest lecture by Kunal Marwaha (Prove2Me)"
     sourceMaterial := #[
       ⟨"Brown CS1715: LoVe chapter 9", "https://browncs1715.github.io/lectures/LoVe09_OperationalSemantics_Demo.html"⟩
     ]
