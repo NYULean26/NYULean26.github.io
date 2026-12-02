@@ -304,7 +304,7 @@ def schedule : Array Meeting := #[
   {
     date := date "2026-11-25" "Nov 25"
     kind := .lecture 12
-    title := "Proofs by reflection and operational semantics"
+    title := "Proofs by reflection"
     detail := some "Reify polynomial inequalities and prove them by adaptive subdivision. Derive the execution of a while loop using big-step and small-step semantics."
     sourceMaterial := #[
       ⟨"Brown CS1715: LoVe chapter 9", "https://github.com/BrownCS1715/fpv2026/blob/main/LoVe/Lectures/LoVe09_OperationalSemantics_Demo.lean"⟩
